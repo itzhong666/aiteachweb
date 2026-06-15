@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.itzhong.server.common.mapper.UserInfoMapper">
+
+    <select id="getUserInfo" resultType="com.itzhong.model.vo.UserInfoVo">
+        SELECT
+        u.work_id workId,
+        u.username AS username,
+        u.real_name AS realName,
+        u.role_id AS roleId,
+        u.email AS email,
+        u.phone AS phone,
+        u.gender_id AS genderId,
+        u.avatar_url AS avatarUrl,
+        d.id AS departmentId,
+        d.name AS departmentName from user u
+
+    </select>
+</mapper>
